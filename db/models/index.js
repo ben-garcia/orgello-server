@@ -13,12 +13,12 @@ let sequelize;
 if (env === 'production') {
   sequelize = new Sequelize(process.env.DATABASE_URL);
 } else {
-  sequelize = new Sequelize(
-    config.database,
-    config.username,
-    config.password,
-    config,
-  );
+  sequelize = new Sequelize({
+    database: config.database,
+    username: config.username,
+    password: config.password,
+    dialect: config.dialect,
+  });
 }
 
 fs.readdirSync(__dirname) // read all files in the current directory

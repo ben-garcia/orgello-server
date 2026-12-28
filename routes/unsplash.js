@@ -7,8 +7,8 @@ global.fetch = require('node-fetch');
 const router = express.Router();
 
 const unsplash = new Unsplash({
-  applicationId: process.env.UNSPLASH_APPLICATION_ID,
-  secret: process.env.UNSPLASH_SECRET,
+  applicationId: process.env.UNSPLASH_ACCESS_KEY,
+  secret: process.env.UNSPLASH_SECRET_KEY,
 });
 
 function validateQueryParams(req, res, next) {
