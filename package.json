@@ -6,12 +6,12 @@
   "description": "server for orgello",
   "license": "MIT",
   "scripts": {
-    "migrate": "sequelize-cli db:migrate",
+    "db:migrate": "sequelize-cli db:migrate",
     "start": "nodemon src/index",
-    "status": "sequelize-cli db:migrate:status"
+    "db:status": "sequelize-cli db:migrate:status"
   },
   "dependencies": {
-    "bcrypt": "^5.0.0",
+    "bcryptjs": "^3.0.3",
     "body-parser": "^1.20.3",
     "cors": "^2.8.5",
     "dotenv": "^7.0.0",
