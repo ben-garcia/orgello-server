@@ -61,7 +61,7 @@ router.post(
 );
 
 // update the card with properties in req.body
-router.put(
+router.patch(
   '/:cardId',
   validateParam,
   isTokenPresent,

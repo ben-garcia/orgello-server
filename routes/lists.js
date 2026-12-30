@@ -62,7 +62,7 @@ router.post(
 
 // update the list with the given id using property/properties
 // in req.body
-router.put(
+router.patch(
   '/:listId',
   validateParam,
   isTokenPresent,

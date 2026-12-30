@@ -115,7 +115,7 @@ router.post(
 
 // update the board with the given id using property/properties
 // in req.body
-router.put(
+router.patch(
   '/:boardId',
   validateParam,
   isTokenPresent,
