@@ -24,10 +24,12 @@ function validateQueryParams(req, res, next) {
     next(new Error('query param cannot be empty'));
   }
 
-  // make sure the query.query is a string(only containing letters a-zA-Z)
-  if (!/^[a-zA-Z]+$/.test(query)) {
+  // make sure the query.query contains letters and the ' '(space) character.
+  if (!/^[a-zA-Z ]+$/.test(query)) {
     res.status(422);
-    next(new Error('query param can only contain letters(a-zA-Z)'));
+    next(
+      new Error('query param can only contain letters(a-zA-Z) and " "(space)'),
+    );
   }
 
   // convert arguements to numbers
